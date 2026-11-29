@@ -57958,5 +57958,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1261,
+        "date": "2026-11-29",
+        "answers": [
+            {
+                "level": -1,
+                "group": "BODYWEIGHT EXERCISES",
+                "members": [
+                    "BEAR CRAWL",
+                    "BURPEE",
+                    "CRUNCH",
+                    "MOUNTAIN CLIMBER"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "WHIT",
+                "members": [
+                    "CENT",
+                    "FARTHING",
+                    "PITTANCE",
+                    "SOU"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "CARTOON FAMILY SURNAMES",
+                "members": [
+                    "BELCHER",
+                    "GRIFFIN",
+                    "HILL",
+                    "SIMPSON"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "ENDING IN WORDS FOR THE MAIN IDEA",
+                "members": [
+                    "DEMEANING",
+                    "DISAPPOINT",
+                    "MANTICORE",
+                    "ZOOLOGIST"
+                ]
+            }
+        ]
     }
 ]
