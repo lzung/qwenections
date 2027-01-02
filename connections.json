@@ -59476,5 +59476,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1294,
+        "date": "2027-01-02",
+        "answers": [
+            {
+                "level": -1,
+                "group": "FLUB",
+                "members": [
+                    "BLOW",
+                    "BOBBLE",
+                    "BUMBLE",
+                    "MUFF"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "KINDS OF JARS",
+                "members": [
+                    "COOKIE",
+                    "MASON",
+                    "SWEAR",
+                    "TIP"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "WOODWORKING TRADES",
+                "members": [
+                    "CARPENTER",
+                    "COOPER",
+                    "JOINER",
+                    "LUTHIER"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "___MOON GETAWAYS",
+                "members": [
+                    "BABY",
+                    "BUDDY",
+                    "HONEY",
+                    "MINI"
+                ]
+            }
+        ]
     }
 ]
